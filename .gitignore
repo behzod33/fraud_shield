@@ -70,6 +70,5 @@ logs/
 outputs/
 output/
 
-# --- файлы >10 МБ ---
-/data/raw/test.csv
+# --- Файлы больше 50 МБ (лимит GitHub): откуда скачать — DATASETS.md ---
 /data/raw/train.csv

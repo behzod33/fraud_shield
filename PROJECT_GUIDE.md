@@ -36,11 +36,12 @@ models/code/
 pip install pandas scikit-learn joblib matplotlib seaborn streamlit
 ```
 
-1. Обучите модель: выполните `models/code/model_v2.ipynb` — он сохранит `model.joblib` (файл модели в git не хранится).
-2. Запустите приложение: `streamlit run models/code/app.py`.
+1. Обучите модель: выполните `models/code/model_v2.ipynb` — он сохранит `models/code/model.joblib`
+   (файл модели в git не хранится).
+2. Запустите приложение из корня проекта: `streamlit run models/code/app.py`.
 
-> В ноутбуках и `app.py` остались абсолютные пути Windows (`D:\Projects\Zypl\...`).
-> Перед запуском замените их на относительные, например `data/processed/db_v2.csv` и `models/code/model.joblib`.
+Пути к данным в ноутбуках относительные: ноутбуки запускаются из своей папки
+(`notebooks/`, `models/code/`, `data/`).
 
 ## Данные
 

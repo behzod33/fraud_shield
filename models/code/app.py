@@ -1,9 +1,12 @@
+from pathlib import Path
+
 import streamlit as st
 import joblib
 import pandas as pd
 
 # Загрузка модели и названий признаков
-model = joblib.load('D:\Projects\Zypl\ML\Проект\FraudShield\models\code\model.joblib')
+# model.joblib создаётся ноутбуком model_v2.ipynb и лежит рядом с этим файлом
+model = joblib.load(Path(__file__).resolve().parent / 'model.joblib')
 
 # Функция для предсказания
 def predict(input_data):
